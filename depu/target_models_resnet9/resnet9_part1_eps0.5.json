@@ -1,0 +1,22 @@
+{
+    "architecture": "ResNet9(ResNet[1,1,1,1])",
+    "use_imagenet_pretrain": true,
+    "part_index": 1,
+    "target_epsilon": 0.5,
+    "actual_epsilon": 0.4945335359638081,
+    "target_delta": 0.00011111111111111112,
+    "train_size": 9000,
+    "val_size": 1000,
+    "best_val_acc": 29.7,
+    "best_epoch": 20,
+    "final_train_acc": 25.65236620964175,
+    "final_val_acc": 29.7,
+    "epochs": 20,
+    "batch_size": 128,
+    "lr": 0.01,
+    "weight_decay": 0.0005,
+    "momentum": 0.9,
+    "max_grad_norm": 1.0,
+    "noise_multiplier": 3.3203125,
+    "gpu_id": "0"
+}
